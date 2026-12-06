@@ -1,0 +1,149 @@
+$date
+  Fri Dec  4 22:12:33 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module ci7427_tb $end
+$var reg 1 ! t_i1 $end
+$var reg 1 " t_i2 $end
+$var reg 1 # t_i3 $end
+$var reg 1 $ t_i4 $end
+$var reg 1 % t_i5 $end
+$var reg 1 & t_i6 $end
+$var reg 1 ' t_i7 $end
+$var reg 1 ( t_i8 $end
+$var reg 1 ) t_i9 $end
+$var reg 1 * t_o1 $end
+$var reg 1 + t_o2 $end
+$var reg 1 , t_o3 $end
+$scope module uut $end
+$var reg 1 - i1 $end
+$var reg 1 . i2 $end
+$var reg 1 / i3 $end
+$var reg 1 0 o1 $end
+$var reg 1 1 i4 $end
+$var reg 1 2 i5 $end
+$var reg 1 3 i6 $end
+$var reg 1 4 o2 $end
+$var reg 1 5 i7 $end
+$var reg 1 6 i8 $end
+$var reg 1 7 i9 $end
+$var reg 1 8 o3 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+0"
+0#
+0$
+0%
+0&
+0'
+0(
+0)
+1*
+1+
+1,
+0-
+0.
+0/
+10
+01
+02
+03
+14
+05
+06
+07
+18
+#100000000
+1!
+1$
+1'
+0*
+0+
+0,
+1-
+00
+11
+04
+15
+08
+#200000000
+0!
+1"
+0$
+1%
+0'
+1(
+0-
+1.
+01
+12
+05
+16
+#300000000
+1!
+1$
+1'
+1-
+11
+15
+#400000000
+0!
+0"
+1#
+0$
+0%
+1&
+0'
+0(
+1)
+0-
+0.
+1/
+01
+02
+13
+05
+06
+17
+#500000000
+1!
+1$
+1'
+1-
+11
+15
+#600000000
+0!
+1"
+0$
+1%
+0'
+1(
+0-
+1.
+01
+12
+05
+16
+#700000000
+1!
+1$
+1'
+1-
+11
+15
+#800000000

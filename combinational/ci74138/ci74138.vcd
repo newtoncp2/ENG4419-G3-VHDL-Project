@@ -1,0 +1,67 @@
+$date
+  Sat Dec  5 23:23:11 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module ci74138_tb $end
+$var reg 3 ! t_en[2:0] $end
+$var reg 3 " t_i[2:0] $end
+$var reg 8 # t_o[7:0] $end
+$scope module uut $end
+$var reg 3 $ en[2:0] $end
+$var reg 3 % i[2:0] $end
+$var reg 8 & o[7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b000 !
+b010 "
+b11111111 #
+b000 $
+b010 %
+b11111111 &
+#100000000
+b110 !
+b101 "
+b110 $
+b101 %
+#200000000
+b100 !
+b000 "
+b100 $
+b000 %
+#300000000
+b001 "
+b001 %
+#400000000
+b010 "
+b010 %
+#500000000
+b011 "
+b011 %
+#600000000
+b100 "
+b100 %
+#700000000
+b101 "
+b101 %
+#800000000
+b110 "
+b110 %
+#900000000
+b111 "
+b111 %
+#1000000000

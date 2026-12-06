@@ -1,0 +1,100 @@
+$date
+  Sat Dec  5 23:49:43 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module ci7474_tb $end
+$var reg 1 ! t_clear1 $end
+$var reg 1 " t_preset1 $end
+$var reg 1 # t_clk1 $end
+$var reg 1 $ t_d1 $end
+$var reg 1 % t_q1 $end
+$var reg 1 & t_nq1 $end
+$var reg 1 ' t_clear2 $end
+$var reg 1 ( t_preset2 $end
+$var reg 1 ) t_clk2 $end
+$var reg 1 * t_d2 $end
+$var reg 1 + t_q2 $end
+$var reg 1 , t_nq2 $end
+$var reg 1 - stop_sim $end
+$scope module uut $end
+$var reg 1 . clear1 $end
+$var reg 1 / preset1 $end
+$var reg 1 0 clk1 $end
+$var reg 1 1 d1 $end
+$var reg 1 2 q1 $end
+$var reg 1 3 nq1 $end
+$var reg 1 4 clear2 $end
+$var reg 1 5 preset2 $end
+$var reg 1 6 clk2 $end
+$var reg 1 7 d2 $end
+$var reg 1 8 q2 $end
+$var reg 1 9 nq2 $end
+$var reg 1 : temp_q1 $end
+$var reg 1 ; temp_q2 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+0"
+X#
+0$
+1%
+0&
+0'
+1(
+X)
+0*
+0+
+1,
+0-
+1.
+0/
+X0
+01
+12
+03
+04
+15
+X6
+07
+08
+19
+1:
+0;
+#50000000
+#60000000
+0!
+1"
+0%
+1&
+1'
+0(
+1+
+0,
+0.
+1/
+02
+13
+14
+05
+18
+09
+0:
+1;
+#120000000
+1!
+1(
+1.
+15
